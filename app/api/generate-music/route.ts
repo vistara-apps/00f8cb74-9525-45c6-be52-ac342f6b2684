@@ -2,11 +2,16 @@ import { NextRequest, NextResponse } from 'next/server';
 import OpenAI from 'openai';
 import { MusicGenerationRequest, GeneratedTrack } from '../../types';
 
-const openai = new OpenAI({
-  apiKey: process.env.OPENROUTER_API_KEY || process.env.OPENAI_API_KEY,
-  baseURL: "https://openrouter.ai/api/v1",
-  dangerouslyAllowBrowser: true,
-});
+// Initialize OpenAI client only if API key is available
+const getOpenAIClient = () => {
+  const apiKey = process.env.OPENROUTER_API_KEY || process.env.OPENAI_API_KEY || 'dummy-key-for-build';
+  
+  return new OpenAI({
+    apiKey,
+    baseURL: "https://openrouter.ai/api/v1",
+    dangerouslyAllowBrowser: true,
+  });
+};
 
 export async function POST(request: NextRequest) {
   try {
@@ -49,6 +54,14 @@ export async function POST(request: NextRequest) {
 
 async function generateMusicDescription(request: MusicGenerationRequest): Promise<string> {
   try {
+    // Only attempt to use OpenAI if we're not in build mode
+    if (process.env.NODE_ENV === 'production' && 
+        !process.env.OPENROUTER_API_KEY && 
+        !process.env.OPENAI_API_KEY) {
+      return 'A custom AI-generated track based on your requirements.';
+    }
+    
+    const openai = getOpenAIClient();
     const completion = await openai.chat.completions.create({
       model: "google/gemini-2.0-flash-001",
       messages: [

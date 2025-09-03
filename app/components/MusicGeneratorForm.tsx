@@ -17,9 +17,7 @@ export function MusicGeneratorForm({ onGenerate, isGenerating = false }: MusicGe
   const [mood, setMood] = useState('Upbeat');
   const [parameters, setParameters] = useState<MusicParameters>({
     tempo: 120,
-    key: 'C',
     duration: 60,
-    instruments: ['Synth'],
     energy: 75,
     complexity: 50,
   });

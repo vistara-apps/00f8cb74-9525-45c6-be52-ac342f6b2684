@@ -24,7 +24,8 @@
     "openai": "^4.67.3",
     "lucide-react": "^0.263.1",
     "framer-motion": "^10.16.16",
-    "recharts": "^2.12.7"
+    "recharts": "^2.12.7",
+    "pino-pretty": "^10.3.1"
   },
   "devDependencies": {
     "@types/node": "^20",
