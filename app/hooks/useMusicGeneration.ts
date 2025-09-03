@@ -34,7 +34,7 @@ export function useMusicGeneration() {
         setTimeout(() => {
           setCurrentTrack(prev => prev ? {
             ...prev,
-            status: 'complete',
+            status: 'completed',
             audioFileUrl: '/api/mock-audio' // Mock audio URL
           } : null);
           setIsGenerating(false);
