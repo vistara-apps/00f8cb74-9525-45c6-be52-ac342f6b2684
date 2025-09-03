@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "Meloir",
+    "subtitle": "Built with Zara",
+    "description": "Meloir is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://00f8cb74952545c6be52ac342f6b2684-qifi-5u92s1syw-vistara.vercel.app",
+    "splashImageUrl": "https://00f8cb74952545c6be52ac342f6b2684-qifi-5u92s1syw-vistara.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://00f8cb74952545c6be52ac342f6b2684-qifi-5u92s1syw-vistara.vercel.app/image.png",
+    "tagline": "Meloir",
+    "screenshotUrls": [
+      "https://00f8cb74952545c6be52ac342f6b2684-qifi-5u92s1syw-vistara.vercel.app/screenshot.png",
+      "https://00f8cb74952545c6be52ac342f6b2684-qifi-5u92s1syw-vistara.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://00f8cb74952545c6be52ac342f6b2684-qifi-5u92s1syw-vistara.vercel.app/api/webhook"
+  }
+}

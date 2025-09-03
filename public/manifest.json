@@ -1,0 +1,14 @@
+{
+  "name": "Meloir",
+  "description": "Meloir is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://00f8cb74-9525-45c6-be52-ac342f6b2684.vistara.dev",
+  "properties": {
+    "app": {
+      "name": "Meloir",
+      "description": "Meloir is a Base Mini App built with Zara.",
+      "url": "https://00f8cb74-9525-45c6-be52-ac342f6b2684.vistara.dev",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
